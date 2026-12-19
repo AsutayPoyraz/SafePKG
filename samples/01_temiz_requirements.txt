@@ -1,0 +1,6 @@
+# SafePKG sentetik temiz örnek
+# Tüm bağımlılıklar kesin sürümlere sabitlenmiştir; risk bulgusu beklenmez.
+requests==2.32.3
+flask==3.0.3
+SQLAlchemy==2.0.31
+pydantic==2.7.4

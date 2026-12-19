@@ -1,0 +1,6 @@
+#!/bin/sh
+# SafePKG komut satırı sarmalayıcısı (POSIX / Git Bash).
+# Örnek: ./safepkg scan samples/01_temiz_requirements.txt
+# Çalışma dizinini değiştirmez; yalnızca Python CLI'sını çağırır.
+SCRIPT_DIR=$(CDPATH= cd -- "$(dirname -- "$0")" && pwd)
+PYTHONPATH="$SCRIPT_DIR${PYTHONPATH:+:$PYTHONPATH}" PYTHONUTF8=1 exec python -m backend.cli "$@"

@@ -1,0 +1,9 @@
+# SafePKG sentetik karışık örnek
+# Ek indeks, trusted-host, typosquatting ve sabitlenmemiş sürümler içerir.
+--extra-index-url https://pypi.example.invalid/simple
+--trusted-host pypi.example.invalid
+
+reqeusts>=2.31.0
+flask
+django==5.0.6
+PyYAML==6.0.1
